@@ -1,0 +1,13 @@
+# React
+front/node_modules
+front/.env
+front/build
+
+# Express
+back/node_modules
+back/.env
+
+# Général
+node_modules
+.env
+.DS_Store
